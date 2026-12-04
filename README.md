@@ -15,7 +15,6 @@
 | | **Codexion** | ![Finalizado](https://img.shields.io/badge/Estado-Finalizado-Success) | ![100/100](https://img.shields.io/badge/Score-100%2F100-success) | [Ver Repo](https://github.com/pmelo-cl/Codexion) |
 | **4** | **Pac_Man** | ![Finalizado](https://img.shields.io/badge/Estado-Finalizado-Success) | ![100/100](https://img.shields.io/badge/Score-100%2F100-success) | [Ver Repo](https://github.com/pmelo-cl/Pac_Man) |
 | | **NetPractice** | ![Finalizado](https://img.shields.io/badge/Estado-Finalizado-success) | ![100/100](https://img.shields.io/badge/Score-100%2F100-success) | - |
-
 | | **RAG_Against_the_Machine** | ![Finalizado](https://img.shields.io/badge/Estado-Finalizado-success) | ![100/100](https://img.shields.io/badge/Score-100%2F100-success) | [Ver Repo](https://github.com/pmelo-cl/RAG_Against_the_Machine) |
 | **5** | **The_Answer_Protocol** | ![En proceso](https://shields.io)) | ![En proceso](https://shields.io) | [Ver Repo](https://github.com/pmelo-cl/The_Answer_Protocol) |
 
@@ -39,3 +38,8 @@ A continuación, detallo los logros técnicos más significativos alcanzados dur
 
 #### Milestone 4
 *   **Pac_man:** Desarrollo del videojuego clasico Pacman con el uso de pygame, haciendo uso de propramacion orientada a objetos
+*   **NetPractice:** Entrenamiento teorico y practico de el funcionamiento de las redes y el netwirking. Desde el funcionamiento de las IPs hasta subredes, mascaras, tablas de enrutamiento etc.
+*   **RAG_Against_the_Machine:** Desarrollo de un sistema RAG completamente funcional separado por sus distintas fases. Desde la indexación hasta la generacion con un modelo pequeño (Quen)
+
+#### Milestone 5
+*   **The_Answer_Protocol:** Desarrollo de un videojuego online MMO con capacidad de conexión a un servidor por varios clientes. La conexión cliente-servidor se hace en lenguaje C con protocolo TCP/IP, la GUI esta hecha en C++.
