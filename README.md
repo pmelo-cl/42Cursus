@@ -16,7 +16,7 @@
 | **4** | **Pac_Man** | ![Finalizado](https://img.shields.io/badge/Estado-Finalizado-Success) | ![100/100](https://img.shields.io/badge/Score-100%2F100-success) | [Ver Repo](https://github.com/pmelo-cl/Pac_Man) |
 | | **NetPractice** | ![Finalizado](https://img.shields.io/badge/Estado-Finalizado-success) | ![100/100](https://img.shields.io/badge/Score-100%2F100-success) | - |
 | | **RAG_Against_the_Machine** | ![Finalizado](https://img.shields.io/badge/Estado-Finalizado-success) | ![100/100](https://img.shields.io/badge/Score-100%2F100-success) | [Ver Repo](https://github.com/pmelo-cl/RAG_Against_the_Machine) |
-| **5** | **The_Answer_Protocol** | ![En proceso]([https://shields.io](https://img.shields.io/badge/Estado-En_proceso-orange))) | ![En proceso]([https://shields.io](https://img.shields.io/badge/Estado-En_proceso-orange) | [Ver Repo](https://github.com/pmelo-cl/The_Answer_Protocol) |
+| **5** | **The_Answer_Protocol** | ![Static Badge](https://img.shields.io/badge/Estado-En_proceso-orange) | ![Static Badge](https://img.shields.io/badge/Estado-En_proceso-orange) | [Ver Repo](https://github.com/pmelo-cl/The_Answer_Protocol) |
 
 
 A continuación, detallo los logros técnicos más significativos alcanzados durante cada Milestone, enfocándome en la eficiencia del código y la resolución de problemas complejos.
